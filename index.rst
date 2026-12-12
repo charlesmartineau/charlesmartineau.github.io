@@ -19,9 +19,7 @@ with `Pat Akey <https://www.patakeyfinance.com/>`__, `Vincent Gregoire <http://w
 With `Oliver Boguth <http://www.public.asu.edu/~oboguth/>`__, `Adlai Fisher <https://www.sauder.ubc.ca/Faculty/People/Faculty_Members/Fisher_Adlai>`__ and
 `Vincent Gregoire <http://www.vincentgregoire.com>`__ [`SSRN <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4131740>`__]
 
-**News Selection and Asset Pricing** R&R at MS.
 
-With `Jordi Mondria <http://individual.utoronto.ca/jmondria>`__ [`SSRN <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4194851>`__] 
 
 **Social Media and the Distortion of Price Revelation** R&R at MS.
 
@@ -70,6 +68,9 @@ Information economics
   
   with `Marius Zoican <https://www.mariuszoican.com/>`__ [`JFM <https://www.sciencedirect.com/science/article/abs/pii/S1386418123000472>`__] [`SSRN <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3376162>`__]
 
+- **News Selection and Asset Pricing** *Conditionally accepted at Management Science,* 2026
+
+  With `Jordi Mondria <http://individual.utoronto.ca/jmondria>`__ [`SSRN <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4194851>`__] 
 
 General asset pricing
 ---------------------
